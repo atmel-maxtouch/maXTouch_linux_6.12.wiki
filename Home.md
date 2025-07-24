@@ -11,4 +11,14 @@ The maXTouch Linux driver is designed to support the Linux input subsystem.  The
 
 The Linux driver can be compiled as an in-built driver or as a module to be loaded after the initial kernel boot.  The documentation provides details regarding the driver function along with debug and tests options.
 
-All testing has been done using Ubuntu OS version 22.04 recommended by the Linux4SAM website _https://developerhelp.microchip.com/xwiki/bin/view/applications/linux4sam/_
+All testing has been done using Ubuntu OS ver. 22.04 recommended by the Linux4SAM website  
+_https://developerhelp.microchip.com/xwiki/bin/view/applications/linux4sam/_
+
+For kernel 6.12 development, the Microchip SAMA7D65-Curiosity board is used for Linux driver integration and testing.
+ 
+For full board bring up instructions, refer to the developer link below.  
+https://developerhelp.microchip.com/xwiki/bin/view/applications/linux4sam/Boards/sama7d65curosity/
+
+Where applicable, changes to the bring up instructions will be noted in this Wiki.
+
+
