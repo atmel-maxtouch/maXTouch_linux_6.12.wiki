@@ -1,3 +1,2 @@
-[[Home]]
-
-[[SAMA7D65 Curiosity Board]]
+* [[Home]]
+  * [[SAMA7D65 Curiosity Board]]
