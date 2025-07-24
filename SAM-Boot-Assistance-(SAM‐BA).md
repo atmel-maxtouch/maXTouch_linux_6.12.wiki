@@ -11,3 +11,4 @@ Previous versions of the SAM-BA programming application can be found at the foll
 
 https://github.com/atmelcorp/sam-ba/releases
 
+Refer to the **Programming the SAMA7D65 Curiosity Board** Wiki page for more details regarding the use of SAM-BA.
