@@ -1,3 +1,3 @@
 * [[Home]]
   * [[SAMA7D65 Curiosity Board]]
-  * [[SAM Boot Assistance (SAMA-BA)]]
+  * [[SAM Boot Assistance (SAM-BA)]]
