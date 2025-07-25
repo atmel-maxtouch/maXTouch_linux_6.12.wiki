@@ -1,6 +1,7 @@
 The information in this Wiki references the maXTouch_linux_6.12 Github repository. 
 
 Within this repository, the user will find the releases for the maXTouch Linux driver tested under Kernel 6.12.
+The maXTouch Linux driver may have changes to accommodate the different kernel versions.
 
 The latest released versions of the driver can be found at the following location:
 
