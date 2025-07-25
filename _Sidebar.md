@@ -3,3 +3,4 @@
   * [[SAM Boot Assistance (SAM‐BA)]]
   * [[putty Terminal Program]]
   * [[Github Repository (maXTouch Linux 6.12)]]
+  * [[Building Source and Tools Setup]]
