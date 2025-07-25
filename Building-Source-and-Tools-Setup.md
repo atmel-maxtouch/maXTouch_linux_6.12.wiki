@@ -1,5 +1,3 @@
-Touchscreen driver development and testing is done on the SAMA7D65 Curiosity board using prebuilt demo images.
-
 For the SAMA7D65 board, it is necessary to modify various support files within the kernel to use the maXTouch Linux Driver. 
 
 Although the main Linux4SAM kernel repository (Linux & Open Source for AT91 Microchip Microprocessors) Github site has a working maXTouch Linux Driver,
@@ -7,7 +5,7 @@ it does not contained the many added features to support newer maXTouch chips al
 
 For the touchscreen development, a prebulit demo image is used for testing with the various components and links noted below:
 
-[SAMA7D65 Curiosity Board Page](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/SAMA7D65-Curiosity-Board)
+[SAMA7D65 Curiosity Board Demo Images](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/SAMA7D65-Curiosity-Board)
 
 The demo image contains the following components:
 
@@ -26,7 +24,7 @@ The demo image contains the following components:
    > Link: [Linux4SAM Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/applications/linux4sam/Boards/)
 
 Modified versions of the kernel support files are located in the maXTouch_linux_6.12 Github website.
-The maXTouch Linux driver within the kernel is the main component being modified during this development.
+The maXTouch Linux driver within the kernel and the u-boot-env.bin file are the main components being modified during this development.
+The other components of the demo image will not be used.
 
-The following sections describe the modifications to the driver and associated support files.
-***
+The following sections within this Wiki describe the modifications to the driver and associated support files.
