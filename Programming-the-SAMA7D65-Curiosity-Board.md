@@ -23,7 +23,7 @@ This is an added step based on other prior boards used for Linux development.
 This step is required to boot from NAND Flash.
 
 If there is a connection issue with the maXTouch device, the following error messages may appear:
-T
+
     [    1.439719] atmel_mxt_ts 2-004b: Resetting chip
     [    2.483944] atmel_mxt_ts 2-004b: __mxt_write_reg_crc: i2c send failed (-5)
     [    2.489434] atmel_mxt_ts 2-004b: Read Info Block failed(-5)
@@ -34,6 +34,9 @@ T
     [    2.512898] atmel_mxt_ts 2-004b: Bootloader address: 27
     [    2.517243] atmel_mxt_ts 2-004b: mxt_bootloader_read: i2c recv failed (-121)
     [    2.523010] atmel_mxt_ts 2-004b: probe with driver atmel_mxt_ts failed with error -121
+
+This indicates the chip is missing or there is a connection issue.  
+The maXTouch Linux driver will try to test for bootloader mode before it reports a failure.
 
 
 
