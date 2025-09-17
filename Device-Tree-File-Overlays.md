@@ -35,7 +35,7 @@ and
         fdt = "fdt_lvds_newvision";
     };
 
-The sama7d65_curiosity_lvds_custom.dtso file file has been modified to contain the following lines:
+The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the following lines:
 
     atmel_mxt_ts@4b {
     compatible = “atmel,atmel_mxt_ts”;
