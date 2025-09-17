@@ -28,3 +28,9 @@ The maXTouch Linux driver within the kernel and the u-boot-env.bin file are the 
 The other components of the demo image will not be used.
 
 The following sections within this Wiki describe the modifications to the driver and associated support files.
+
+1. Device Tree Files Overlays
+2. Configuring the Kernel Options
+3. Building the Kernel Source
+4. Modifying the U-boot-env.txt File
+5. Loading the Touch Driver
