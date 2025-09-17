@@ -37,4 +37,4 @@ Baud rate settings: 115200, 8bits, parity none, 1 stop bit, no flow control
 **Logging**
 
 If logging is required, the putty configuration menu can be used to select logging.
-Select _**Printable Output**_ for example to record session data to a putty.log file.
+Select _**Printable Output**_, for example, to record session data to a putty.log file.
