@@ -28,7 +28,7 @@ configure the terminal emulator (as in text below).
     [102738.833176] usbserial: USB Serial support registered for FTDI USB Serial Device
     [102738.833189] ftdi_sio 1-2:1.0: FTDI USB Serial Device converter detected
     [102738.833222] usb 1-2: Detected FT232R
-    [102738.837983] usb 1-2: FTDI USB Serial Device converter now attached to **ttyUSB0**
+    [102738.837983] usb 1-2: FTDI USB Serial Device converter now attached to ttyUSB0
 
 The following settings should be used for putty terminal.
 
