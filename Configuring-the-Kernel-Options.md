@@ -13,13 +13,13 @@ The defconfig file is the Linux kernel definition file for specific architecture
 
 Different flavors of these files are located in the _arch/arm/configs/_ directory. 
 
-For the SAMA5D3 platform, the **sama5_defconfig** file is used.
+For the SAMA7D65 platform, the **sama7_defconfig** file is used for default initialization settings.
 
-The **.config** file is generated or modified using the defconfig file by the following command:
+The **.config** file is generated using the defconfig file by the following command:
 
-    make ARCH=arm sama5_defconfig
+    make ARCH=arm sama7_defconfig
 
-The **.config** file is automatically generated from the `make` command. The resulting **.config** file will contain the following two entries that allow touchscreen support to be enabled:
+The **.config** file is automatically generated from the `make` command. The resulting **.config** file will contain the following two entries that allow the touchscreen support to be enabled and built-in with the kernel image:
 
     CONFIG_INPUT_TOUCHSCREEN=y
     CONFIG_TOUCHSCREEN_ATMEL_MXT=y
