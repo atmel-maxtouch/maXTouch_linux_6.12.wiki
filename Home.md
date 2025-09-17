@@ -7,7 +7,7 @@ Introduction
 This wiki is provided to help developers understand and integrate the maXTouch Linux driver using kernel 6.12.
 Minor changes are required in the maXTouch Linux driver for kernel 6.12, and will be noted within the Wiki.
 
-The maXTouch Linux driver is designed to support the Linux input subsystem.  The driver resides in the _drivers/input/touchscreen_ directory of the Linux kernel and interfaces with the hardware to generate 2D touch events.
+The maXTouch Linux driver is designed to support the Linux input subsystem.  The driver resides in the **_drivers/input/touchscreen_** directory of the Linux kernel and interfaces with the hardware to generate 2D touch events.
 
 The Linux driver can be compiled as an in-built driver or as a module to be loaded after the initial kernel boot.  This documentation provides details regarding the driver function along with debug and tests options.
 
