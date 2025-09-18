@@ -2,8 +2,9 @@
 
 The device tree source files, overlays, and associated include files describe the hardware resources assigned from the SAMA7D65 MPU chip to support communication to the touch controller.
 
-For the SAMA7D65 curiosity board, the repository is located at the following link: https://github.com/atmel-maxtouch/dt-overlay-at91
-Within the dt-overlay-at91/samad765_curiosity/ folder, there are several .dtso (device tree overlay source files), used to modify the existing .dtb (device tree blob).
+For the SAMA7D65 Curiosity board, the location of the main .dts file is at the following location _/arch/arm/boot/dts/microchip/at91-sama7d65_curiosity.dts_,  This defines the common resources for the board, which then overlays can be added later.  
+
+The general device tree overlay repository for the different SAM devices is located at the following link: https://github.com/atmel-maxtouch/dt-overlay-at91.  Within the dt-overlay-at91/samad765_curiosity/ folder, there are several .dtso (device tree overlay source files), used to modify the existing .dtb (device tree blob).
 
 * sama7d65_curiosity_lvds_custom.dtso -- Modified device tree file used to assign resources for the maXTouch controller
 
@@ -46,9 +47,9 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     pinctrl-names = “default”;
     pinctrl-0 = <&pinctrl_mxt_irq &pinctrl_mxt_rst>;
 
-    resync-enabled;   /* Set if resync required, HA protocol */
+    resync-enabled;   /* Set if resync logic required for HA protocol */
 
-    /* Use to modify config file name, if not present, no config update attempted */
+    /* Used to modify config filename. If not present, no config update attempted */
     atmel,cfg_name = "maxtouch.cfg";
 
     /* Customize if config space is encrypted */
@@ -61,8 +62,8 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     atmel,xsize = <0>;
     atmel,ysize = <0>;
 
-    vdda-supply = <&mic23150_reg>;
-    vdd-supply = <&vdd_3v3>;
+    vdda-supply = <&mic23150_reg>;   /* LDO used on the the LVDS panel, enable pin control here */
+    vdd-supply = <&vdd_3v3>;         /* LDO used on SAMA7D65 board */
     };
 
     * The device slave address is set to 0x4b.
@@ -71,7 +72,8 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     * The resync logic is enabled and used if the device is using HA protocol
     * The configuration file name is defaulted to _maxtouch.cfg_
     * The orientation of the sensor is defined in device and used if configuration is encrypted
-    * Supply voltage labels are defined for the touchscreen
+    * The device tree variable _vdd_3v3_ and _mic23150_reg _ define the voltages used for the touchscreen
+    > *  These voltages are specific to the SAMA7d65 development board
 
 
 
