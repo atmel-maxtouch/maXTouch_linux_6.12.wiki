@@ -7,6 +7,7 @@
   * [[Device Tree File Overlays]]
   * [[Configuring the Kernel Options]]
   * [[Building the Kernel Source]]
+  * [[Compiling the device tree overlay]]
   * [[Modifying the u-boot-env.txt file]]
   * [[Loading the Touch Driver]]
   * [[Programming Demo Project]]
