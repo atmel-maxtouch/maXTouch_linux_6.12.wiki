@@ -19,7 +19,7 @@ Checkout version
 
     git checkout linux4microchip+sama7d65-202502
 
-Make the defconfig file and code.  (Follow steps in **https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/Building-the-Kernel-Source** to obtain the cross compile toolchain) 
+Make the defconfig file and code.  (Follow steps in **[Building the Kernel Source](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/Building-the-Kernel-Source)** to obtain the cross compile toolchain) 
 
     make sama5d3_xplained_nandflash_defconfig
     make
