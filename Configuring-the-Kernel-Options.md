@@ -49,4 +49,4 @@ The following addition is made to the **Makefile** to add the compiled maXTouch 
 
      obj-$(CONFIG_TOUCHSCREEN_ATMEL_MXT) += atmel_mxt_ts.o
 
-If a loadable module is needed, then the 'make menuconfig' can be used to generate a .ko module flie.
+If a loadable module is needed, then the 'make menuconfig' can be used to generate a .ko module file.
