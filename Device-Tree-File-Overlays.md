@@ -66,14 +66,14 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     vdd-supply = <&vdd_3v3>;         /* LDO used on SAMA7D65 board */
     };
 
-    * The device slave address is set to 0x4b.
-    * The reset line is active low and uses pin PC3
-    * The interrupt line is set to falling edge triggered using pin PB16
-    * The resync logic is enabled and used if the device is using HA protocol
-    * The configuration file name is defaulted to _maxtouch.cfg_
-    * The orientation of the sensor is defined in device and used if configuration is encrypted
-    * The device tree variable _vdd_3v3_ and _mic23150_reg _ define the voltages used for the touchscreen
-      * These voltages are specific to the SAMA7d65 development board
+    1. The device slave address is set to 0x4b.
+    2. The reset line is active low and uses pin PC3
+    3. The interrupt line is set to falling edge triggered using pin PB16
+    4. The resync logic is enabled and used if the device is using HA protocol
+    5. The configuration file name is defaulted to _maxtouch.cfg_
+    6. The orientation of the sensor is defined in device tree, used if configuration is encrypted
+    7. The device tree variable _vdd_3v3_ and _mic23150_reg _ define the voltages used for the touchscreen
+       a. These voltages are specific to the SAMA7d65 development board
 
 
 
