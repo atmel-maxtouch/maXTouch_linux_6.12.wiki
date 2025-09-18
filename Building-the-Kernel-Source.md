@@ -29,4 +29,4 @@ To build the kernel:
 This will build the kernel and place the resulting compiled kernel image (**zImage**) in the _arch/arm/boot_ directory.
 A new device tree binary file will also be compiled with the resulting file **at91-sama7d65_curiosity.dtb** being located in the _arch/arm/boot/dts_ directory.
 
-The **zImage** can now be incorporated with the .itb (Flattened Image Tree file) and added as a new file to the demo project.
+The **zImage** can now be incorporated into a .itb (Flattened Image Tree file) and added as a new file to the demo project.
