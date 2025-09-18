@@ -11,11 +11,11 @@ The **.config** file is generated using one of the following methods:
 
 The defconfig file is the Linux kernel definition file for specific architectures and systems. 
 
-Different flavors of these files are located in the _arch/arm/configs/_ directory. 
+Different flavors of these files are located in the _arch/arm/configs/_ directory for various platforms.
 
 For the SAMA7D65 platform, the **sama7_defconfig** file is used for default initialization settings.
 
-The **.config** file is generated using the defconfig file by the following command:
+The **.config** file is generated using the defconfig file by using the following command:
 
     make ARCH=arm sama7_defconfig
 
@@ -26,7 +26,7 @@ The **.config** file is automatically generated from the `make` command. The res
 
 Alternatively, the `menuconfig` application can be used to generate the **.config** file. To do this, the **Kconfig** file (located in the _drivers/input/touchscreen/_ directory) must contain the touchscreen option that will be seen in the menu list when the user runs the `menuconfig` application. 
 
-In this case, the config TOUCHSCREEN_ATMEL_MXT entry in the Kconfig file defines a method that allows the user to chose whether the atmel_mxt_ts driver is included in the compiled image as built-in code or as a module:
+In this case, the config TOUCHSCREEN_ATMEL_MXT entry in the Kconfig file defines a method that allows the user to chose whether the atmel_mxt_ts.c driver is included in the compiled image as built-in code or as a module:
 
     config TOUCHSCREEN_ATMEL_MXT
     tristate "Atmel mXT I2C Touchscreen"
@@ -45,7 +45,7 @@ To run the `menuconfig` option to configure the kernel options, use the followin
 
 The final modification is an entry in the  **Makefile** located in the _drivers/input/touchscreen/_ directory.
 
-The following addition is made to the **Makefile** to add the compiled maXTouch driver to the list of drivers to be built-in the kernel once the kernel loads.  If a module is required, this entry should be commented out in the **Makefile**.
+The following addition is made to the **Makefile** to add the compiled maXTouch driver to the list of drivers to be built into the kernel once the kernel loads.  If a module is required, this entry can be commented out in the **Makefile**.
 
 `obj-$(CONFIG_TOUCHSCREEN_ATMEL_MXT) += atmel_mxt_ts.o`
 
