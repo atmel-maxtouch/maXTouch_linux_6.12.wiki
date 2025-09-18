@@ -73,7 +73,7 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     * The configuration file name is defaulted to _maxtouch.cfg_
     * The orientation of the sensor is defined in device and used if configuration is encrypted
     * The device tree variable _vdd_3v3_ and _mic23150_reg _ define the voltages used for the touchscreen
-    > *  These voltages are specific to the SAMA7d65 development board
+      * These voltages are specific to the SAMA7d65 development board
 
 
 
