@@ -15,11 +15,11 @@ Added the following variables, if not already done:
 
 Add the kernel repository where the updated **zImage** can be found
 
-   export KERNEL_DIR=/home/<user-directory>/projects/maXTouch_linux_6.12/
-   export KERNEL_BUILD_DIR=/home/<user-directory>/projects/maXTouch-linux_6.12/
+    export KERNEL_DIR=/home/<user-directory>/projects/maXTouch_linux_6.12/
+    export KERNEL_BUILD_DIR=/home/<user-directory>/projects/maXTouch-linux_6.12/
 
 Now compile the sama7d65_curiosity.dtbo files and sama7d65_curiosity.itb file with the following command
 
-   make sama7d65_curiosity.itb
+    make sama7d65_curiosity.itb
 
 Copy the compiled sama7d65_curiosity.itb file to the demo project directory or reference the location of the file in the script used to create the update u-boot-env.bin file.
