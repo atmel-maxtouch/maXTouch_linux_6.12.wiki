@@ -4,19 +4,19 @@ Loading the Touch Driver as a Module
 Development and testing of the touch driver is done both as a built-in driver and a loadable kernel module (LKM).
 
 If the touch driver is built-in, then take note of any dependencies that may be required, such as a hardware cipher engine.
-These drivers that manage the use of any hardware ciphers should be stated before the touch driver if encryption is required.
+These drivers that manage the use of any hardware ciphers should be started before the touch driver if encryption is required.
 
 If the touch controller is to be updated through a configuration file (maxtouch.cfg) at system startup, then the touch driver will need to be compiled as a module. 
 
-Before the kernel is built, the defconfig file can be modified to create a driver module (atmel_mst_ts.ko).  Alternatively, the GUI based terminal tool **_menuconfig _** can be used to modify the .config file used for kernel configuration.
+Before the kernel is built, the defconfig file can be modified to create a driver module (atmel_mst_ts.ko).  Typically a GUI based terminal tool **_menuconfig_** can be used to modify the .config file used for kernel configuration.
 
-.config file located at the root of the kernel repository should have a entry similar to below:
+The .config file located at the root of the kernel repository and should have a entry similar to below:
 
     CONFIG_TOUCHSCREEN_ATMEL_MXT=m
 
 After the driver module is built, the user can install the module using the following command for testing
 
-    insmod /sys/lib/modules/atmel_mxt_ts.ko
+    insmod atmel_mxt_ts.ko
 
 The following commands can be used to ensure the correct permissions are set up for the driver module once it is
 installed:
@@ -27,7 +27,7 @@ installed:
 
 The chmod and dmesg_restrict lines are used to allow debug access to the chip during integration and debugging.
 
-Permissions should be restored for production.
+For more details see the [Configuring the Kernel Options](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/Configuring-the-Kernel-Options) page.
 
 
 
