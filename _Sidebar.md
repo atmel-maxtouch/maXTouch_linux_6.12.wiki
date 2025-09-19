@@ -24,4 +24,5 @@
     * [[Viewing Touch Events (getevent)]]
     * [[Debug File System Interface (sysfs)]]
     * [[/dev interface (i2c-dev)]]
+    * [[Android Debug Bridge, adb]]
     * [[mxt-app]]
