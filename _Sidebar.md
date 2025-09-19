@@ -10,7 +10,7 @@
     * [[Compiling the device tree overlay]]
   * [[Modifying the u-boot-env.txt file]]
   * [[Programming Demo Project]]
-  * [[Loading the Touch Driver]]
+  * [[Loading the Touch Driver as a Module]]
 * [[maXTouch Linux Driver]]
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
