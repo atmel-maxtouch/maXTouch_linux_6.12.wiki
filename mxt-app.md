@@ -26,5 +26,7 @@ The mxt-app command line features also allow scripts to be created for automated
 
 NOTE:  mxt-app v1.32 and above is required to work with chips enabled with HA protocol.
 
-For full command line features, click on the link below:[https://github.com/atmel-maxtouch/mxt-app/wiki](https://github.com/atmel-maxtouch/mxt-app/wiki)
+For full command line features, click on the link below:
+
+[https://github.com/atmel-maxtouch/mxt-app/wiki](https://github.com/atmel-maxtouch/mxt-app/wiki)
 
