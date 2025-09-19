@@ -18,6 +18,10 @@ After the driver module is built, the user can install the module using the foll
 
     insmod atmel_mxt_ts.ko
 
+You can remove the module with the following command:
+
+    rmmod atmel_mxt_ts.ko
+
 The following commands can be used to ensure the correct permissions are set up for the driver module once it is
 installed:
 
