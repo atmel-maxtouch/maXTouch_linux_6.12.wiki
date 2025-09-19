@@ -4,7 +4,7 @@ Modifying the U boot env.txt File
 The U-boot environment binary file **u-boot-env.bin** contains the u-boot parameters for the SAMA7d65 board in binary format.
 The plaintext format of the .bin file can be found in the **u-boot-env.txt** file.  This text file is used to create the .bin image using the mkenvimage kernel tool.  
 
-The u-boot-env.txt defines the address locations where the kernel will be loaded, the size of the fit image, and a number of display panel options.  In our development system, we will use the NewVision display parameters.
+The u-boot-env.txt defines the address locations where the kernel will be loaded, the size of the fit image, and a number of display panel options.  In our development system, we will customize the _headless_ u-boot-env.txt to load the sama7d65_curiosity_lvds_custom.dtbo file using NewVision display parameters.
 
 To customize the the **u-boot-env.bin** file, we use a script called **create_env.sh**.
 
@@ -19,7 +19,7 @@ Checkout version
 
     git checkout linux4microchip+sama7d65-202502
 
-Make the defconfig file and code.  (Follow steps in **[Building the Kernel Source](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/Building-the-Kernel-Source)** to obtain the cross compile toolchain) 
+Compile the defconfig file and code.  (Follow steps in **[Building the Kernel Source](https://github.com/atmel-maxtouch/maXTouch_linux_6.12/wiki/Building-the-Kernel-Source)** to obtain the cross compile toolchain) 
 
     make sama5d3_xplained_nandflash_defconfig
     make
