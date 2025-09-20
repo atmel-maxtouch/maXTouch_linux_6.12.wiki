@@ -46,7 +46,7 @@ from the dmesg (driver message) buffer or the maXTouch device Message Processor 
 ### mem_access
 
 The __**mem_access**__ binary attribute provides read and write access to the touch device. 
-It is used for updating the configuration, as well as, provides access to the device when using the mxt-app application. 
+It is used for updating the configuration, as well as, provides access to the device when using the **mxt-app** application. 
 
 Permissions to this attribute must be a minimum of 644 to allow data to be buffered between the device and the mxt-app application.
 
