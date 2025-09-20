@@ -1,4 +1,4 @@
-Devices can be assessed directly via the i2c-dev debug interface by giving location information on the command line to mxt-app.
+Devices can be assessed directly via the i2c-dev debug interface by giving location information on the command line to **mxt-app**.
 
 The i2c-dev interface is documented in the Linux kernel source, in **_/Documentation/i2c/dev-interface.rst_**
 
