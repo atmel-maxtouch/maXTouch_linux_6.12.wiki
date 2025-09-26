@@ -1,6 +1,6 @@
 * [[Home]]
   * [[Github Repository (maXTouch Linux 6.12)]]
-  * [[maXTouch_4.19 vs maXTouch_6.12 Differences]]
+  * [[maXTouch_4.19 vs maXTouch_6.12 driver diffs]]
   * [[SAMA7D65 Curiosity Board]]
   * [[SAM Boot Assistance (SAM‐BA)]]
   * [[putty Terminal Program]]
