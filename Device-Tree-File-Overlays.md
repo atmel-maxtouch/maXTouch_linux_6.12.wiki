@@ -36,6 +36,17 @@ and
         fdt = "fdt_lvds_newvision";
     };
 
+
+Under the definition of the i2C0 bus, the atmel_mxt_ts compatible driver name is listed in the device tree file.  Use of DMA mode in the i2c-at91-master.c driver is also disabled to prevent I2C bus **timeout **errors.
+
+     &i2c0 {
+         #address-cells = <1>;
+         #size-cells = <0>;
+         dmas = <0>, <0>;       /* Added to disable use of DMA mode */
+         .
+         .
+         .
+       
 The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the following lines:
 
     atmel_mxt_ts@4b {
