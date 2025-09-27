@@ -73,7 +73,7 @@ The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the fo
     atmel,xsize = <0>;
     atmel,ysize = <0>;
 
-    vdda-supply = <&mic23150_reg>;   /* LDO used on the the LVDS panel, enable pin control here */
+    vdda-supply = <&mic23150_reg>;   /* LDO used on the LVDS panel, enable pin control here */
     vdd-supply = <&vdd_3v3>;         /* LDO used on SAMA7D65 board */
     };
 
