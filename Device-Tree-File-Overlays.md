@@ -50,7 +50,7 @@ Under the definition of the i2C0 bus, the atmel_mxt_ts compatible driver name is
 The sama7d65_curiosity_lvds_custom.dtso file has been modified to contain the following lines:
 
     atmel_mxt_ts@4b {
-    compatible = “atmel,atmel_mxt_ts”;
+    compatible = “atmel,maxtouch”;
     reg = <0x4b>;    /* Device slave address */
     interrupt-parent = <&pioa>;
     reset-gpios = <&pioa PIN_PC3 GPIO_ACTIVE_LOW>;
