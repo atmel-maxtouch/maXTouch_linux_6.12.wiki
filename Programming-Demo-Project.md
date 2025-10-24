@@ -1,4 +1,4 @@
-Programming the SAMA5D3 Xplained Board
+Programming the SAMA7D65 Curiosity Board
 --------------------------------------
 
 Programming the SAMA7D65 Curiosity board requires the use of the SAM-BA application.
