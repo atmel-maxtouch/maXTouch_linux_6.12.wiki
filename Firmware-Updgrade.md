@@ -7,6 +7,8 @@ The maXTouch “.enc” firmware files are in ASCII HEX and must be converted in
 
 The file must be placed in the firmware loader path similar to the **maxtouch.cfg** file.
 
+    cp maxtouch.fw > /lib/firmware/maxtouch.fw
+
 The following command is used to trigger the firmware update through the sysfs attribute _**update_fw**_:
 
     echo maxtouch.fw > /sys/bus/i2c/drivers/atmel_mxt_ts/1-004a/update_fw
