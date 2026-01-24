@@ -5,9 +5,7 @@ The maXTouch “.enc” firmware files are in ASCII HEX and must be converted in
 
     xxd -r -p firmware.enc > /lib/firmware/maxtouch.fw
 
-The file must be placed in the firmware loader path similar to the **maxtouch.cfg** file.
-
-    cp maxtouch.fw > /lib/firmware/maxtouch.fw
+The file must be placed in the firmware loader path similar to the **maxtouch.cfg** file, if not done in the prior command.
 
 The following command is used to trigger the firmware update through the sysfs attribute _**update_fw**_:
 
