@@ -12,7 +12,7 @@ The general device tree overlay repository for the different SAM devices is loca
 
 This source files is used to create a Flattened Image Tree file (.itb) that will include the image of the kernel along with the overlay files to be used with the SAMA7D65 board.
 
-Within the sama7d65_curiosity.itb file, the following entries can be found:
+Within the sama7d65_curiosity.its file, the following entries can be found:
 
     fdt_lvds_custom {
         description = "Device Tree blob New Vision 10.1 inch display panel overlay";
