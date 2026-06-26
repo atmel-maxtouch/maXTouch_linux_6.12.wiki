@@ -8,7 +8,7 @@ Checkout version
 
     git checkout dt_overlay_2025_07_09_v1.40
 
-Added the following variables, if not already done:
+Added the environment variables, if not already done:
 
     export CROSS_COMPILE=arm-none-linux-gnueabihf-
     export ARCH=arm
